@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+.venv/
+
+# Environment
+.env
+
+# Generated projects
+generated/
+backend/generated/
+
+# Node modules
+**/node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Python cache
+**/__pycache__/
